@@ -65,6 +65,12 @@ A SaaS project concept for helping petrol pump owners manage day-to-day operatio
 - Learn backend APIs and database design.
 - Develop and publish a complete full-stack project.
 
+## GitHub Contribution Activity
+
+I believe in consistent learning and building. Every commit is a small step forward.
+
+Visit my [GitHub profile](https://github.com/theakashchaudhary) to explore my repositories and contribution history. GitHub automatically displays the contribution calendar on the profile page.
+
 ---
 
 **Learn. Build. Debug. Repeat.**
