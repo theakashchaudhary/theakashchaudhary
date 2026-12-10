@@ -67,9 +67,9 @@ A SaaS project concept for helping petrol pump owners manage day-to-day operatio
 
 ## GitHub Contribution Activity
 
-I believe in consistent learning and building. Every commit is a small step forward.
-
-Visit my [GitHub profile](https://github.com/theakashchaudhary) to explore my repositories and contribution history. GitHub automatically displays the contribution calendar on the profile page.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/theakashchaudhary/theakashchaudhary/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph" />
+</p>
 
 ---
 
